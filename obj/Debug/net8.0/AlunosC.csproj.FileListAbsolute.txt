@@ -1,0 +1,14 @@
+C:\Users\mnylf\AlunosC\bin\Debug\net8.0\AlunosC.exe
+C:\Users\mnylf\AlunosC\bin\Debug\net8.0\AlunosC.deps.json
+C:\Users\mnylf\AlunosC\bin\Debug\net8.0\AlunosC.runtimeconfig.json
+C:\Users\mnylf\AlunosC\bin\Debug\net8.0\AlunosC.dll
+C:\Users\mnylf\AlunosC\bin\Debug\net8.0\AlunosC.pdb
+C:\Users\mnylf\AlunosC\obj\Debug\net8.0\AlunosC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mnylf\AlunosC\obj\Debug\net8.0\AlunosC.AssemblyInfoInputs.cache
+C:\Users\mnylf\AlunosC\obj\Debug\net8.0\AlunosC.AssemblyInfo.cs
+C:\Users\mnylf\AlunosC\obj\Debug\net8.0\AlunosC.csproj.CoreCompileInputs.cache
+C:\Users\mnylf\AlunosC\obj\Debug\net8.0\AlunosC.dll
+C:\Users\mnylf\AlunosC\obj\Debug\net8.0\refint\AlunosC.dll
+C:\Users\mnylf\AlunosC\obj\Debug\net8.0\AlunosC.pdb
+C:\Users\mnylf\AlunosC\obj\Debug\net8.0\AlunosC.genruntimeconfig.cache
+C:\Users\mnylf\AlunosC\obj\Debug\net8.0\ref\AlunosC.dll
